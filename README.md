@@ -38,6 +38,8 @@ The welcome and sign up pages are public. Everything else is private to each cou
 
 ## Screenshots
 
+The signed in screens use a demo space.
+
 ### Welcome
 
 | Desktop | Mobile |
@@ -49,6 +51,30 @@ The welcome and sign up pages are public. Everything else is private to each cou
 | Desktop | Mobile |
 | --- | --- |
 | <img src="docs/screenshots/signup-desktop.png" width="640" alt="Sign up page, desktop view"> | <img src="docs/screenshots/signup-mobile.png" width="200" alt="Sign up page, mobile view"> |
+
+### Home
+
+<img src="docs/screenshots/home-desktop.png" width="640" alt="Home, desktop view">
+
+### Memories calendar
+
+<img src="docs/screenshots/memories-calendar-desktop.png" width="640" alt="Memories calendar, desktop view">
+
+### Love letters
+
+<img src="docs/screenshots/love-letters-desktop.png" width="640" alt="Love letters, desktop view">
+
+### Discovery moodboard
+
+<img src="docs/screenshots/discovery-moodboard-desktop.png" width="640" alt="Discovery moodboard, desktop view">
+
+### Theme picker
+
+<img src="docs/screenshots/theme-picker-desktop.png" width="640" alt="Theme picker, desktop view">
+
+### Special dates (onboarding)
+
+<img src="docs/screenshots/special-dates-desktop.png" width="640" alt="Special dates (onboarding), desktop view">
 
 ## How to Run
 
